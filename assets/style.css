@@ -1,0 +1,269 @@
+/* Premium Modern University Management System CSS - GTK 3 COMPATIBLE */
+
+@define-color primary #4361ee;
+@define-color primary_hover #3251d4;
+@define-color secondary #7209b7;
+@define-color success #06b6d4;
+@define-color success_hover #0891b2;
+@define-color danger #f72585;
+@define-color danger_hover #d91070;
+@define-color warning #f59e0b;
+@define-color bg_main #f0f2f8;
+@define-color bg_card #ffffff;
+@define-color text_main #1e1b4b;
+@define-color text_muted #6b7280;
+@define-color sidebar_bg #1a1a2e;
+@define-color sidebar_hover #16213e;
+@define-color sidebar_active #4361ee;
+@define-color border_color #e2e8f0;
+@define-color header_bg #ffffff;
+
+/* ── Base Window ─────────────────────────────────────────── */
+window {
+    background-color: @bg_main;
+    color: @text_main;
+    font-family: "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ── Typography ─────────────────────────────────────────── */
+.title-label {
+    font-size: 28px;
+    font-weight: 800;
+    color: @text_main;
+    padding-bottom: 6px;
+}
+
+.subtitle-label {
+    font-size: 14px;
+    color: @text_muted;
+}
+
+.section-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: @text_muted;
+    letter-spacing: 0.5px;
+    padding: 4px 0;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+.sidebar {
+    background-color: @sidebar_bg;
+    border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.sidebar-title {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.sidebar-group-label {
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 22px 22px 6px 22px;
+}
+
+.sidebar button {
+    background-image: none;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.65);
+    border-radius: 0;
+    border: none;
+    border-left: 3px solid transparent;
+    padding: 16px 22px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.sidebar button:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border-left: 3px solid @sidebar_active;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+button {
+    background-image: none;
+    background-color: @primary;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 13px;
+    border: none;
+}
+
+button:hover {
+    background-color: @primary_hover;
+}
+
+button:active {
+    background-color: #2a41bc;
+}
+
+.success-btn {
+    background-color: @success;
+    color: #ffffff;
+}
+
+.success-btn:hover {
+    background-color: @success_hover;
+}
+
+.success-btn:active {
+    background-color: #0e7490;
+}
+
+.danger-btn {
+    background-color: @danger;
+    color: #ffffff;
+}
+
+.danger-btn:hover {
+    background-color: @danger_hover;
+}
+
+.warning-btn {
+    background-color: @warning;
+    color: #1a1a1a;
+}
+
+.warning-btn:hover {
+    background-color: #d97706;
+}
+
+/* ── Input Fields ────────────────────────────────────────── */
+entry {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1.5px solid @border_color;
+    background-color: @bg_card;
+    color: @text_main;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+entry:focus {
+    border: 1.5px solid @primary;
+    background-color: #fafbff;
+}
+
+entry:disabled {
+    background-color: #f1f5f9;
+    color: @text_muted;
+}
+
+/* ── TreeView (Tables) ───────────────────────────────────── */
+treeview {
+    background-color: @bg_card;
+    color: @text_main;
+    font-size: 13px;
+    border: 1px solid @border_color;
+    border-radius: 0;
+}
+
+treeview:hover {
+    background-color: #f8faff;
+}
+
+treeview header button {
+    background-image: none;
+    background-color: #f8fafc;
+    color: @text_muted;
+    border: none;
+    border-bottom: 2px solid @border_color;
+    border-radius: 0;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+    padding: 12px 14px;
+}
+
+treeview:selected {
+    background-color: @primary;
+    color: white;
+}
+
+/* ── Cards ───────────────────────────────────────────────── */
+.card {
+    background-color: @bg_card;
+    border-radius: 12px;
+    padding: 20px 24px;
+    border: 1px solid @border_color;
+}
+
+/* ── Login Box ───────────────────────────────────────────── */
+.login-box {
+    background-color: @bg_card;
+    border-radius: 16px;
+    padding: 44px 48px;
+    border: 1px solid @border_color;
+}
+
+/* ── Stat / Summary Cards ────────────────────────────────── */
+.stat-card {
+    background-color: @bg_card;
+    border-radius: 12px;
+    padding: 22px 28px;
+    border: 1px solid @border_color;
+    border-top: 4px solid @primary;
+}
+
+.stat-card-success {
+    border-top-color: @success;
+}
+
+.stat-card-danger {
+    border-top-color: @danger;
+}
+
+.stat-card-warning {
+    border-top-color: @warning;
+}
+
+/* ── Scrolled Windows ────────────────────────────────────── */
+scrolledwindow {
+    border: 1px solid @border_color;
+    border-radius: 10px;
+    background-color: @bg_card;
+}
+
+scrolledwindow undershoot.top,
+scrolledwindow undershoot.bottom {
+    background: none;
+}
+
+/* ── Scrollbar Styling ───────────────────────────────────── */
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar slider {
+    background-color: #cbd5e1;
+    border-radius: 10px;
+    min-width: 6px;
+    min-height: 6px;
+    border: 2px solid transparent;
+}
+
+scrollbar slider:hover {
+    background-color: #94a3b8;
+}
+
+/* ── Labels ──────────────────────────────────────────────── */
+label {
+    color: @text_main;
+}
+
+/* ── ComboBox ────────────────────────────────────────────── */
+combobox button {
+    background-color: @bg_card;
+    color: @text_main;
+    border: 1.5px solid @border_color;
+    border-radius: 8px;
+    padding: 8px 14px;
+}

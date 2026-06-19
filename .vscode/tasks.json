@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Project (Make)",
+            "type": "shell",
+            "command": "D:\\usr\\bin\\make.exe",
+            "options": {
+                "env": {
+                    "PATH": "D:\\ucrt64\\bin;D:\\usr\\bin;${env:PATH}"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Clean Project",
+            "type": "shell",
+            "command": "D:\\usr\\bin\\make.exe",
+            "options": {
+                "env": {
+                    "PATH": "D:\\ucrt64\\bin;D:\\usr\\bin;${env:PATH}"
+                }
+            },
+            "args": ["clean"]
+        }
+    ]
+}
